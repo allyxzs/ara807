@@ -1,0 +1,18 @@
+[package]
+name = "ara807"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 807 Roteiros — estrutura, diálogos e revisão de roteiros Fountain, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara807"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara807"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
